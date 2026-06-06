@@ -16,6 +16,11 @@
             "path": ".editorconfig",
             "type": "registry:file",
             "target": "~/.editorconfig"
+          },
+          {
+            "path": ".oxfmtrc.json",
+            "type": "registry:file",
+            "target": "~/.oxfmtrc.json"
           }
         ]
       }
