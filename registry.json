@@ -16,11 +16,6 @@
             "path": ".editorconfig",
             "type": "registry:file",
             "target": "~/.editorconfig"
-          },
-          {
-            "path": "docs/conventions.md",
-            "type": "registry:file",
-            "target": "~/docs/conventions.md"
           }
         ]
       }
